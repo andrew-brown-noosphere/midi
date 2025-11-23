@@ -1,0 +1,1 @@
+/Users/andrewbrown/Sites/codex/AGENTS_TEMPLATE.md

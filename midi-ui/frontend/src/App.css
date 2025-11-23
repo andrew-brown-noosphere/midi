@@ -1,0 +1,153 @@
+/* Reset and base styles */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f2f1ee;
+  font-family: 'Helvetica Neue', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+main.app-container {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  max-width: 480px;
+}
+
+/* Typography */
+h1 {
+  color: #222;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+h2 {
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  color: #444;
+}
+
+/* Panels */
+.settings-panel {
+  background-color: #f9f9f8;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 0.75rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.start-btn {
+  background-color: #1a8f5c;
+  color: white;
+}
+
+.start-btn:hover {
+  background-color: #15754a;
+}
+
+.stop-btn {
+  background-color: #b73a3a;
+  color: white;
+}
+
+.stop-btn:hover {
+  background-color: #962f2f;
+}
+
+/* Track buttons */
+.track-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.track-btn {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  background-color: #eaeaea;
+  border: 1px solid #ccc;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.track-btn.enabled {
+  background-color: #dceee1;
+  border-color: #77c287;
+  color: #134e2a;
+}
+
+.track-btn:hover {
+  opacity: 0.9;
+}
+
+/* Inputs */
+input[type="range"] {
+  width: 100%;
+  accent-color: #4a8a6b;
+}
+
+.track-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.track-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.track-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  background: #ccc;
+  border: 1px solid #888;
+}
+
+.track-btn.enabled {
+  background: #4ade80;
+  color: white;
+}
+
+.track-select {
+  flex-grow: 1;
+  padding: 0.4rem;
+  border-radius: 4px;
+}
+.track-module-select {
+  margin-bottom: 1rem;
+}
+
+.module-radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.25rem;
+}
+
+.module-radio {
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.module-radio input {
+  margin-right: 0.4rem;
+}
